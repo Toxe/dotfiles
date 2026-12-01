@@ -1,0 +1,127 @@
+{
+    "bluetooth": {
+        "format": " {status}",
+        "format-connected": " {device_alias}",
+        "format-disabled": "", // an empty format will hide the module
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}"
+    },
+    "clock": {
+        "format": "{:%d.%m.%Y %H:%M}",
+        "format-alt": "{:%Y-%m-%d}",
+        "interval": 60,
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+    "cpu": {
+        "format": "{icon} {usage:>2}%",
+        "format-icons": [
+            "▁",
+            "▂",
+            "▃",
+            "▄",
+            "▅",
+            "▆",
+            "▇",
+            "█"
+        ],
+        "interval": 1
+    },
+    "cpu_graph": {
+        "interval": 1,
+        "width": 50
+    },
+    "memory": {
+        "format": "{}% "
+    },
+    "mpd": {
+        "consume-icons": {
+            "on": " "
+        },
+        "format": "{stateIcon} {consumeIcon}{randomIcon}{repeatIcon}{singleIcon}{artist} - {album} - {title} ({elapsedTime:%M:%S}/{totalTime:%M:%S})",
+        "format-disconnected": "Disconnected ",
+        "format-stopped": "{consumeIcon}{randomIcon}{repeatIcon}{singleIcon}Stopped ",
+        "interval": 5,
+        "random-icons": {
+            "off": "<span color=\"#f53c3c\"></span> ",
+            "on": " "
+        },
+        "repeat-icons": {
+            "on": " "
+        },
+        "single-icons": {
+            "on": "1 "
+        },
+        "state-icons": {
+            "paused": "",
+            "playing": ""
+        },
+        "tooltip-format": "MPD connected\n{artist} - {album} - {title}",
+        "tooltip-format-disconnected": "MPD (disconnected)",
+        "unknown-tag": "N/A"
+    },
+    "network": {
+        "format-alt": "{ifname}: {ipaddr}/{cidr}",
+        "format-disconnected": "Disconnected ⚠",
+        "format-ethernet": "{ifname}",
+        "format-linked": "{ifname} (No IP)",
+        "format-wifi": "{essid} ({signalStrength}%) ",
+        "tooltip-format": "{ifname} {ipaddr}/{cidr} via {gwaddr}"
+    },
+    // Modules configuration
+    "niri/workspaces": {
+        "hide-empty": true,
+        "workspace-taskbar": {
+            "enable": true
+        }
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "format-icons": {
+            "balanced": "",
+            "default": "",
+            "performance": "",
+            "power-saver": ""
+        },
+        "tooltip": true,
+        "tooltip-format": "Power profile: {profile}\nCPU driver: {cpu_driver}\nPlatform driver: {platform_driver}"
+    },
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-bluetooth": "{volume}% {icon} {format_source}",
+        "format-bluetooth-muted": "󰅶 {icon} {format_source}",
+        "format-icons": {
+            "car": "",
+            "default": [
+                "",
+                "",
+                ""
+            ],
+            "hands-free": "󰂑",
+            "headphone": "",
+            "headset": "󰂑",
+            "phone": "",
+            "portable": ""
+        },
+        "format-muted": "󰅶 {format_source}",
+        "format-source": "{volume}% ",
+        "format-source-muted": "",
+        "on-click": "qpwgraph",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "scroll-step": 1
+    },
+    "temperature": {
+        "critical-threshold": 80,
+        // "format-critical": "{temperatureC}°C",
+        "format": "{temperatureC}°C",
+        "format-icons": [
+            "󰉬",
+            "",
+            "󰉪"
+        ],
+        "hwmon-path": "/sys/devices/pci0000:00/0000:00:18.3/hwmon/hwmon3/temp1_input"
+    },
+    "tray": {
+        "spacing": 0
+    }
+}

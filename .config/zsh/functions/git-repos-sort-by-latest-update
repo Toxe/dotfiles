@@ -1,0 +1,14 @@
+zmodload zsh/datetime
+
+typeset -a lines
+
+for dir in *(/); do
+    [[ -d "$dir/.git" ]] && {
+        pushd -q "$dir"
+        t=$(git show -s --format="%ct")
+        lines+=("$t\t$(strftime "%Y-%m-%d %H:%M:%S" $t)\t$dir")
+        popd -q
+    }
+done
+
+print -l ${(n)lines}

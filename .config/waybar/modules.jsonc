@@ -86,30 +86,6 @@
         "tooltip": true,
         "tooltip-format": "Power profile: {profile}\nCPU driver: {cpu_driver}\nPlatform driver: {platform_driver}"
     },
-    "pulseaudio": {
-        "format": "{volume}% {icon}",
-        "format-bluetooth": "{volume}% {icon} {format_source}",
-        "format-bluetooth-muted": "󰅶 {icon} {format_source}",
-        "format-icons": {
-            "car": "",
-            "default": [
-                "",
-                "",
-                ""
-            ],
-            "hands-free": "󰂑",
-            "headphone": "",
-            "headset": "󰂑",
-            "phone": "",
-            "portable": ""
-        },
-        "format-muted": "󰅶 {format_source}",
-        "format-source": "{volume}% ",
-        "format-source-muted": "",
-        "on-click": "qpwgraph",
-        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
-        "scroll-step": 1
-    },
     "temperature": {
         "critical-threshold": 80,
         // "format-critical": "{temperatureC}°C",
@@ -123,5 +99,18 @@
     },
     "tray": {
         "spacing": 0
+    },
+    "wireplumber": {
+        "format": "{volume}% {icon}",
+        "format-icons": [
+            "",
+            "",
+            ""
+        ],
+        "format-muted": "",
+        "on-click": "qpwgraph",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "scroll-step": 1,
+        "tooltip-format": "Left click: qpwgraph\nRight click: mute"
     }
 }

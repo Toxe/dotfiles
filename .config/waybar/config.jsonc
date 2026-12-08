@@ -13,7 +13,6 @@
     "modules-right": [
         "tray",
         "network",
-        "bluetooth",
         "cpu_graph",
         "cpu",
         "memory",

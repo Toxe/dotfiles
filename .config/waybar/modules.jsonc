@@ -23,6 +23,17 @@
         "interval": 1,
         "width": 50
     },
+    "custom/power": {
+        "format": "",
+        "menu": "on-click",
+        "menu-actions": {
+            "reboot": "systemctl reboot",
+            "shutdown": "systemctl poweroff",
+            "suspend": "systemctl suspend"
+        },
+        "menu-file": "~/.config/waybar/power_menu.xml",
+        "tooltip": false
+    },
     "memory": {
         "format": "{}% "
     },

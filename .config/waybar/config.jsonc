@@ -18,7 +18,8 @@
         "memory",
         "temperature",
         "power-profiles-daemon",
-        "clock"
+        "clock",
+        "custom/power"
     ],
     "include": [
         "modules.jsonc"
